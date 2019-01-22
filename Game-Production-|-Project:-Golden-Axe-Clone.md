@@ -2,7 +2,7 @@ Concept: A retro arcade side-scrolling, hack n’ slash style game that allows f
 
 Code: [https://github.com/jasonpercival/GoldenHax](https://github.com/jasonpercival/GoldenHax)
 
-[The Cinema](https://youtu.be/rTBiYlStxrA)
+
 
 
 
