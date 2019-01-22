@@ -2,4 +2,6 @@ Concept: A retro arcade side-scrolling, hack n’ slash style game that allows f
 
 Code: [https://github.com/jasonpercival/GoldenHax](https://github.com/jasonpercival/GoldenHax)
 
-[Progress Summary #1](https://github.com/jasonpercival/GoldenHax/wiki/Progress-Summary-%231)
+* [Progress Summary #1](https://github.com/jasonpercival/GoldenHax/wiki/Progress-Summary-%231)
+* [Progress Summary #2](https://github.com/jasonpercival/GoldenHax/wiki/Progress-Summary-%232)
+* [Progress Summary #3](https://github.com/jasonpercival/GoldenHax/wiki/Progress-Summary-%233)
