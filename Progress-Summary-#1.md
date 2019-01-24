@@ -2,5 +2,5 @@ The project began with the setup of the Unity project and folder structure. Next
 
 The next steps for this project are going to be implement parallax scrolling as was used in the original arcade hit and improving the characters movement/game mechanics. Additional features will be added to build up the first level to playable state.
 
-[The Cinema](https://youtu.be/rTBiYlStxrA)
+[Video Update](https://youtu.be/rTBiYlStxrA)
 
