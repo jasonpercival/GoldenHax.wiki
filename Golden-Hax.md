@@ -10,4 +10,4 @@ A retro arcade side-scrolling, hack n’ slash style game that allows for two pl
 * [Progress Summary #2](https://github.com/jasonpercival/GoldenHax/wiki/Progress-Summary-%232)
 * [Progress Summary #3](https://github.com/jasonpercival/GoldenHax/wiki/Progress-Summary-%233)
 * [Progress Summary #4](https://github.com/jasonpercival/GoldenHax/wiki/Progress-Summary-%234)
-* [Progress Summary #4](https://github.com/jasonpercival/GoldenHax/wiki/Progress-Summary-%235)
+* [Progress Summary #5](https://github.com/jasonpercival/GoldenHax/wiki/Progress-Summary-%235)
