@@ -6,4 +6,4 @@ The player script now also has game related stated to keep track of the playerâ€
 
 Next steps I will focus on completing the colliders and platforms and begin looking at the enemy mechanics/animations.
 
-Video Update
+[Video Update](https://youtu.be/NHWsosu0eb4)
