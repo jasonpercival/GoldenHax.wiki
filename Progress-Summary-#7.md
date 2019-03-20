@@ -4,4 +4,4 @@ This update also included better handling of the audio with separate sources for
 
 Next steps will focus on having a playable level from start to finish with better exception handling in the code and saving of player preferences/options.
 
-VIDEO LINK
+[Video Update](https://youtu.be/VRdeneWRp7A)
