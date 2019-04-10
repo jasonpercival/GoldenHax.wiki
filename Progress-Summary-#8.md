@@ -4,4 +4,4 @@ This update also includes some better AI for the walking enemy so that they try 
 
 Next steps will continue to focus on having a playable level from start to finish.
 
-[Video Update](https://youtu.be/)
+[Video Update](https://youtu.be/40r3ngiFUT0)
