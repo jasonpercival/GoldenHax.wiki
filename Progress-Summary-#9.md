@@ -4,4 +4,4 @@ This update also includes an indicator to let the player know they can continue 
 
 Next steps will focus on completing the end zone of the first level to enter the bonus stage and creating playable build version.
 
-[Video Update](https://youtu.be/)
+[Video Update](https://youtu.be/W32IwqL3AyM)
