@@ -1,4 +1,4 @@
-The focus this week was to implement a fully playable level. It is now possible to complete the first stage. There are now four different enemy types that each have slightly different abilities that inherit traits from a base enemy class types such as the dodger (elf), walker (regular enemies), and ranged attacker (dragons). 
+The focus this week was to implement a fully playable level. It is now possible to complete the first stage. There are now four different enemy types that each have slightly different abilities that inherit traits from a base enemy class type such as the dodger (elf), walker (regular enemies), and ranged attacker (dragons). 
 
 Included in this update was a production build of the playable version of the game that was tested by a few people other than myself. As a result of that testing some bug fixes and tweaks to the game play were implemented.
 
