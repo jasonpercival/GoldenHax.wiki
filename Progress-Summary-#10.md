@@ -5,3 +5,5 @@ Included in this update was a production build of the playable version of the ga
 Next steps, I would like to refine the attack system of the enemies and the AI to make them more interesting – such as having them circle behind you and charge attack from a distance. There is a long list of things I would like to incorporate from the original version of the game such as multi-player.
 
 [Video Update](https://youtu.be/KLYZpB4-5do)
+
+[View Code](https://github.com/jasonpercival/GoldenHax)
